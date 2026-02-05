@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milad Khalili - Financial & Legal Protection Services</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #000000;
+            color: #e5e5e5;
+            overflow-x: hidden;
+        }
+        
+        .slide {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            position: relative;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+        }
+        
+        .slide:nth-child(even) {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #c0c0c0 0%, #ffffff 50%, #a0a0a0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+            text-shadow: 0 0 30px rgba(192, 192, 192, 0.3);
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #f5f5f5;
+            text-shadow: 0 0 20px rgba(192, 192, 192, 0.2);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #c0c0c0;
+        }
+        
+        .subtitle {
+            font-size: 1.25rem;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+        
+        .hero-content {
+            text-align: center;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .contact-bar {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #d0d0d0;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            padding: 12px 20px;
+            background: rgba(192, 192, 192, 0.1);
+            border-radius: 50px;
+            border: 1px solid rgba(192, 192, 192, 0.2);
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-3px);
+            color: #ffffff;
+            background: rgba(192, 192, 192, 0.2);
+            border-color: #c0c0c0;
+            box-shadow: 0 5px 20px rgba(192, 192, 192, 0.3);
+        }
+        
+        .icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .service-card {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(192, 192, 192, 0.2);
+            border-radius: 16px;
+            padding: 40px 30px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #c0c0c0, #ffffff, #c0c0c0);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(192, 192, 192, 0.5);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(192, 192, 192, 0.1);
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .service-card p, .service-card ul {
+            color: #b0b0b0;
+            line-height: 1.6;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .service-card ul li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .service-card ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #c0c0c0;
+            font-weight: bold;
+        }
+        
+        .opportunity-card {
+            background: linear-gradient(135deg, rgba(192, 192, 192, 0.1) 0%, rgba(192, 192, 192, 0.05) 100%);
+            border: 2px solid rgba(192, 192, 192, 0.3);
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+            text-align: center;
+        }
+        
+        .stat-item {
+            padding: 30px;
+            background: rgba(192, 192, 192, 0.1);
+            border-radius: 12px;
+            border: 1px solid rgba(192, 192, 192, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(192, 192, 192, 0.2);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #c0c0c0, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .why-choose-list {
+            list-style: none;
+            margin-top: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .why-choose-list li {
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(160, 160, 160, 0.2);
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            font-size: 1.1rem;
+            color: #d0d0d0;
+        }
+        
+        .why-choose-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .checkmark {
+            color: #c0c0c0;
+            font-weight: bold;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #c0c0c0 0%, #e0e0e0 50%, #a0a0a0 100%);
+            color: #000000;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+            animation: shimmer 3s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .cta-section h2 {
+            color: #000000;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #1a1a1a;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            background: #000000;
+            color: #c0c0c0;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #000000;
+            margin: 10px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .btn:hover {
+            background: transparent;
+            color: #000000;
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: #000000;
+            border: 2px solid #000000;
+        }
+        
+        .btn-outline:hover {
+            background: #000000;
+            color: #c0c0c0;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: rgba(0,0,0,0.1);
+            color: #000000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: 2px solid #000000;
+        }
+        
+        .social-btn:hover {
+            background: #000000;
+            color: #c0c0c0;
+            transform: translateY(-3px);
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            position: relative;
+            padding: 30px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #c0c0c0, #ffffff);
+            color: #000000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 0 20px rgba(192, 192, 192, 0.5);
+        }
+        
+        .step::after {
+            content: '';
+            position: absolute;
+            top: 60px;
+            left: 50%;
+            width: 100%;
+            height: 2px;
+            background: rgba(192, 192, 192, 0.3);
+            transform: translateX(50%);
+            z-index: 1;
+        }
+        
+        .step:last-child::after {
+            display: none;
+        }
+        
+        .step h4 {
+            color: #f5f5f5;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .step p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+        }
+        
+        .footer {
+            background: #000000;
+            padding: 40px 20px;
+            text-align: center;
+            color: #606060;
+            border-top: 1px solid rgba(192, 192, 192, 0.2);
+        }
+        
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #c0c0c0, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .nav-dots {
+            position: fixed;
+            right: 30px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1000;
+        }
+        
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(192, 192, 192, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .nav-dot.active {
+            background: #c0c0c0;
+            transform: scale(1.3);
+            border-color: #ffffff;
+            box-shadow: 0 0 10px rgba(192, 192, 192, 0.8);
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        
+        .income-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .income-list li {
+            padding: 12px 0;
+            color: #b0b0b0;
+            border-bottom: 1px solid rgba(192, 192, 192, 0.2);
+        }
+        
+        .income-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .highlight-box {
+            background: rgba(192, 192, 192, 0.1);
+            border-left: 4px solid #c0c0c0;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .booking-section {
+            background: rgba(192, 192, 192, 0.05);
+            border: 2px solid rgba(192, 192, 192, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .booking-section h3 {
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+        
+        .booking-section p {
+            color: #b0b0b0;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+        
+        .calendly-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, #c0c0c0, #ffffff);
+            color: #000000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(192, 192, 192, 0.3);
+        }
+        
+        .calendly-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(192, 192, 192, 0.5);
+        }
+        
+        .messaging-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .msg-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: rgba(192, 192, 192, 0.1);
+            color: #c0c0c0;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(192, 192, 192, 0.3);
+        }
+        
+        .msg-btn:hover {
+            background: rgba(192, 192, 192, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .process-steps {
+                flex-direction: column;
+            }
+            
+            .step::after {
+                display: none;
+            }
+            
+            .contact-bar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .nav-dots {
+                display: none;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .social-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        
+        .tagline {
+            font-style: italic;
+            color: #c0c0c0;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            opacity: 0.9;
+        }
+        
+        .legalshield-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .facebook-section {
+            background: linear-gradient(135deg, rgba(24, 119, 242, 0.1), rgba(24, 119, 242, 0.05));
+            border: 2px solid rgba(24, 119, 242, 0.3);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .facebook-section h3 {
+            color: #1877f2;
+            margin-bottom: 15px;
+        }
+        
+        .facebook-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: #1877f2;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .facebook-btn:hover {
+            background: #166fe5;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(24, 119, 242, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Dots -->
+    <div class="nav-dots">
+        <div class="nav-dot active" onclick="scrollToSection(0)"></div>
+        <div class="nav-dot" onclick="scrollToSection(1)"></div>
+        <div class="nav-dot" onclick="scrollToSection(2)"></div>
+        <div class="nav-dot" onclick="scrollToSection(3)"></div>
+        <div class="nav-dot" onclick="scrollToSection(4)"></div>
+        <div class="nav-dot" onclick="scrollToSection(5)"></div>
+        <div class="nav-dot" onclick="scrollToSection(6)"></div>
+    </div>
+
+    <!-- Slide 1: Hero -->
+    <section class="slide" id="slide-0">
+        <div class="container hero-content">
+            <h1>Milad Khalili</h1>
+            <p class="subtitle">Financial Security Advisor & LegalShield Independent Associate</p>
+            <p class="tagline">"Building Financial Foundations & Legal Protection For Families"</p>
+            <span class="legalshield-badge">LEGALSHIELD PARTNER</span>
+            
+            <div class="contact-bar">
+                <a href="tel:+15148030121" class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+1 514-803-0121</span>
+                </a>
+                <div class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <span>Montreal, Quebec</span>
+                </div>
+            </div>
+            
+            <div class="messaging-links" style="margin-top: 30px;">
+                <a href="https://wa.me/15148030121" class="msg-btn" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+                <a href="https://t.me/+15148030121" class="msg-btn" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: About & Booking -->
+    <section class="slide" id="slide-1">
+        <div class="container">
+            <h2>Your Trusted Partner in Finance & Law</h2>
+            
+            <div class="booking-section">
+                <h3>📅 Book a Virtual Call</h3>
+                <p>For your convenience, feel free to book a virtual call with me using Calendly to explore how we can mutually benefit from each other.</p>
+                <a href="https://calendly.com/miladkhalili" class="calendly-btn" target="_blank">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    Schedule Your Call Now
+                </a>
+            </div>
+            
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.2rem; line-height: 1.8; color: #d0d0d0; margin-bottom: 20px;">
+                    I'm Milad Khalili, dedicated to helping individuals and families achieve financial security and legal peace of mind. Through my partnership with Experior Financial Group and LegalShield, I provide comprehensive solutions that protect what matters most.
+                </p>
+                <p style="font-size: 1.1rem; line-height: 1.6; color: #b0b0b0;">
+                    With access to Canada's leading financial institutions and a network of experienced lawyers across the country, I deliver independent, unbiased advice tailored to your unique situation.
+                </p>
+            </div>
+            
+            <div class="facebook-section">
+                <h3>👥 Connect on Facebook</h3>
+                <p>Follow my page for financial tips, legal insights, and business opportunities</p>
+                <a href="https://www.facebook.com/share/18Hy9Ly9eW/" class="facebook-btn" target="_blank">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    Visit Facebook Page
+                </a>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Specialized Services</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">Canada</span>
+                    <span class="stat-label">Wide Coverage</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Financial Services -->
+    <section class="slide" id="slide-2">
+        <div class="container">
+            <h2>Financial Security Services</h2>
+            <p class="subtitle">Comprehensive solutions through Experior Financial Group</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">🛡️</span>
+                    <h3>Life Insurance</h3>
+                    <p>Protect your family's financial future with term life, whole life, and universal life insurance solutions designed to leave a lasting legacy.</p>
+                    <ul>
+                        <li>Term Life Insurance</li>
+                        <li>Whole Life Coverage</li>
+                        <li>Universal Life Plans</li>
+                        <li>Legacy Planning</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">💼</span>
+                    <h3>Investment Planning</h3>
+                    <p>Build wealth with strategies aligned to your risk tolerance and goals. Access to segregated funds and mutual funds.</p>
+                    <ul>
+                        <li>RRSP & TFSA</li>
+                        <li>RESP Education Savings</li>
+                        <li>Segregated Funds</li>
+                        <li>Retirement Income</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🏥</span>
+                    <h3>Health & Disability</h3>
+                    <p>Protect your income and maintain quality of life during unexpected health events or disabilities.</p>
+                    <ul>
+                        <li>Critical Illness Coverage</li>
+                        <li>Disability Insurance</li>
+                        <li>Health Benefits</li>
+                        <li>Income Protection</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">📊</span>
+                    <h3>Retirement & Estate</h3>
+                    <p>Comprehensive strategies for comfortable retirement and efficient wealth transfer to beneficiaries.</p>
+                    <ul>
+                        <li>Retirement Planning</li>
+                        <li>Annuities</li>
+                        <li>Estate Planning</li>
+                        <li>Tax Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: LegalShield Services -->
+    <section class="slide" id="slide-3">
+        <div class="container">
+            <h2>LegalShield Protection Plans</h2>
+            <p class="subtitle">Affordable legal access for every Canadian</p>
+            
+            <div class="highlight-box" style="max-width: 800px; margin: 0 auto 40px; text-align: center; background: rgba(192, 192, 192, 0.1); border: 1px solid rgba(192, 192, 192, 0.3); border-radius: 16px; padding: 30px;">
+                <p style="font-size: 1.2rem; color: #d0d0d0; font-style: italic;">
+                    "LegalShield provides monthly legal protection that gives you access to experienced lawyers across Canada — without hourly billing. Simple monthly fee, no surprises."
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">👨‍👩‍👧‍👦</span>
+                    <h3>Family Legal Plan</h3>
+                    <p>Comprehensive legal protection for your entire family. Get consultations, document reviews, and legal guidance when you need it.</p>
+                    <ul>
+                        <li>Unlimited Legal Consultations</li>
+                        <li>Contract & Document Review</li>
+                        <li>Legal Letters & Calls</li>
+                        <li>Will Preparation</li>
+                        <li>Family Law Matters</li>
+                        <li>Real Estate Transactions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🚗</span>
+                    <h3>Driver Protection</h3>
+                    <p>Protect your license and rights with legal support for traffic tickets and driving-related matters across Canada.</p>
+                    <ul>
+                        <li>Traffic Ticket Defense</li>
+                        <li>License Protection</li>
+                        <li>Driving Rights</li>
+                        <li>Accident Representation</li>
+                        <li>24/7 Emergency Access</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🏢</span>
+                    <h3>Business Protection</h3>
+                    <p>Essential legal protection for business owners, entrepreneurs, and home-based businesses.</p>
+                    <ul>
+                        <li>Business Consultations</li>
+                        <li>Contract Review & Drafting</li>
+                        <li>Debt Collection Letters</li>
+                        <li>Compliance Guidance</li>
+                        <li>Employment Law</li>
+                        <li>Business Formation</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🛡️</span>
+                    <h3>IDShield Identity Protection</h3>
+                    <p>Comprehensive identity theft protection and restoration services for individuals and families.</p>
+                    <ul>
+                        <li>Credit Monitoring</li>
+                        <li>Identity Theft Alerts</li>
+                        <li>Privacy Monitoring</li>
+                        <li>Licensed Investigator Access</li>
+                        <li>Full-Service Restoration</li>
+                        <li>Social Media Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Career Opportunity -->
+    <section class="slide" id="slide-4">
+        <div class="container">
+            <h2>Join Our Team</h2>
+            <p class="subtitle">Build your career as a Sales Associate</p>
+            
+            <div class="two-column" style="margin-top: 40px;">
+                <div>
+                    <h3 style="color: #ffffff;">Financial Services Associate</h3>
+                    <p style="color: #b0b0b0; margin-bottom: 20px; line-height: 1.6;">
+                        Partner with Experior Financial Group to build a rewarding career in financial services. Help families achieve financial security while building your own business.
+                    </p>
+                    
+                    <ul class="income-list">
+                        <li>✓ Commission-based income with unlimited earning potential</li>
+                        <li>✓ Flexible schedule - work from anywhere</li>
+                        <li>✓ Comprehensive training and mentorship</li>
+                        <li>✓ Access to top insurance and investment providers</li>
+                        <li>✓ Tri-Brid technology platform support</li>
+                        <li>✓ Residual income opportunities</li>
+                        <li>✓ Recognition and incentive programs</li>
+                    </ul>
+                    
+                    <div class="highlight-box">
+                        <strong style="color: #c0c0c0;">Ideal For:</strong>
+                        <p style="color: #b0b0b0; margin-top: 10px;">Entrepreneurs, financial professionals, career changers, and anyone passionate about helping others achieve financial freedom.</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 style="color: #ffffff;">LegalShield Independent Associate</h3>
+                    <p style="color: #b0b0b0; margin-bottom: 20px; line-height: 1.6;">
+                        Join LegalShield's mission to provide equal access to the liberty, equality, and justice every Canadian deserves. Build a business selling essential legal protection plans.
+                    </p>
+                    
+                    <ul class="income-list">
+                        <li>✓ Low startup cost - begin your business journey today</li>
+                        <li>✓ Daily, weekly, or monthly commission payments</li>
+                        <li>✓ Bonuses for new memberships and team building</li>
+                        <li>✓ No inventory required</li>
+                        <li>✓ Work from home or anywhere</li>
+                        <li>✓ Comprehensive training and support</li>
+                        <li>✓ Advancement opportunities</li>
+                        <li>✓ Help people access affordable legal services</li>
+                    </ul>
+                    
+                    <div class="highlight-box">
+                        <strong style="color: #c0c0c0;">Compensation:</strong>
+                        <p style="color: #b0b0b0; margin-top: 10px;">Earn commissions on personal sales, overrides on team sales, and bonuses. Choose direct deposit daily, weekly, or monthly (subject to minimums).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Why Work With Us -->
+    <section class="slide" id="slide-5">
+        <div class="container">
+            <h2>Why Partner With Us?</h2>
+            <p class="subtitle">The advantages of joining our team</p>
+            
+            <ul class="why-choose-list">
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Dual Revenue Streams</strong><br>
+                        Offer both financial services and legal protection - two essential needs for every family and business. Maximize your earning potential with complementary services.
+                    </div>
+                </li>
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Established Partnerships</strong><br>
+                        Leverage our relationships with Experior Financial Group and LegalShield - two respected names in their industries. Access proven systems and support.
+                    </div>
+                </li>
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Mentorship from Industry Veteran</strong><br>
+                        Learn from my 15+ years of experience in financial services. Get hands-on training, shadowing opportunities, and ongoing support to ensure your success.
+                    </div>
+                </li>
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Flexible Business Model</strong><br>
+                        Work part-time or full-time, from home or in the field. Build your business at your own pace while maintaining work-life balance.
+                    </div>
+                </li>
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Make a Real Difference</strong><br>
+                        Help families protect their financial future and legal rights. Provide peace of mind during uncertain times - truly meaningful work.
+                    </div>
+                </li>
+                <li>
+                    <span class="checkmark">✓</span>
+                    <div>
+                        <strong>Canada-Wide Opportunity</strong><br>
+                        Licensed to operate across Canada (where applicable). Build a national business from your home base in Montreal.
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Slide 7: CTA -->
+    <section class="cta-section" id="slide-6">
+        <div class="container">
+            <h2>Ready to Take the Next Step?</h2>
+            <p>Whether you're looking for financial protection, legal services, or a rewarding career opportunity, I'm here to help you succeed.</p>
+            
+            <div style="margin-bottom: 40px; background: rgba(255,255,255,0.9); padding: 30px; border-radius: 16px; display: inline-block; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                <div style="font-size: 1.4rem; margin-bottom: 15px; font-weight: 700; color: #000000;">Milad Khalili</div>
+                <div style="font-size: 1.1rem; color: #333333; margin-bottom: 8px;">📱 +1 514-803-0121</div>
+                <div style="font-size: 0.9rem; margin-top: 15px; color: #666666; font-weight: 600;">Financial Security Advisor | LegalShield Associate</div>
+            </div>
+            
+            <div style="margin-bottom: 30px; position: relative; z-index: 2;">
+                <a href="https://calendly.com/miladkhalili" class="btn" target="_blank">📅 Book a Call</a>
+                <a href="https://www.facebook.com/share/18Hy9Ly9eW/" class="btn btn-outline" target="_blank">👥 Facebook</a>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://wa.me/15148030121" class="social-btn" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+                <a href="https://t.me/+15148030121" class="social-btn" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    Telegram
+                </a>
+            </div>
+            
+            <div style="font-size: 0.9rem; opacity: 0.8; max-width: 600px; margin: 30px auto 0; position: relative; z-index: 2;">
+                <p>Licensed Financial Security Advisor | LegalShield Independent Associate</p>
+                <p style="margin-top: 10px;">Serving Montreal, Quebec & Across Canada</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">Milad Khalili</div>
+        <p>© 2025 All rights reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.85rem;">
+            Financial Services offered through Experior Financial Group | LegalShield Independent Associate
+        </p>
+        <p style="margin-top: 5px; font-size: 0.8rem; opacity: 0.6;">
+            *LegalShield services provided by PPL Legal Care of Canada Corporation. 
+            Financial services subject to licensing requirements by province.
+        </p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation dots
+        function scrollToSection(index) {
+            const slide = document.getElementById(`slide-${index}`);
+            slide.scrollIntoView({ behavior: 'smooth' });
+            updateActiveDot(index);
+        }
+        
+        // Update active dot on scroll
+        function updateActiveDot(index) {
+            const dots = document.querySelectorAll('.nav-dot');
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+        
+        // Intersection Observer for scroll detection
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.5
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const index = parseInt(entry.target.id.split('-')[1]);
+                    updateActiveDot(index);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all slides
+        document.querySelectorAll('.slide, .cta-section').forEach((slide) => {
+            observer.observe(slide);
+        });
+        
+        // Add animation on scroll
+        const animateOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.service-card, .stat-item, .step').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            animateOnScroll.observe(el);
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
